@@ -2,6 +2,10 @@
 
 A static, source-first company filings explorer built with HTML5, CSS3, vanilla JavaScript and Chart.js. It is designed for GitHub Pages and performs analysis entirely in the browser.
 
+**Live Website:** https://aishwaryraj72.github.io/filesure-company-story/
+
+**GitHub Repository:** https://github.com/aishwaryraj72/filesure-company-story
+
 ## Project folder structure
 
 Keep the following structure together in one project folder. `index.html`, `styles.css`, `app.js`, `data-engine.js` and `filings.json` must sit at the project root (the same folder). The test file stays in the `tests` subfolder.
@@ -14,6 +18,9 @@ filesure-builder/
 ├── data-engine.js
 ├── filings.json
 ├── README.md
+├── ai-chats/
+│   ├── chatgpt-conversation.md
+│   └── filesure-chatgpt-history.pdf
 └── tests/
     └── data-engine.test.js
 ```
@@ -22,7 +29,7 @@ The stylesheet link in `index.html` is `styles.css`, and the default dataset is 
 
 ## Run locally
 
-Open a terminal with the current working directory set to `filesure-builder/` (the folder containing `index.html` and `filings.json`) and run:
+Open a terminal with the current working directory set to the project folder (the folder containing `index.html` and `filings.json`) and run:
 
 ```bash
 python -m http.server 8000
@@ -32,7 +39,7 @@ Open http://localhost:8000. Browsers block the default `fetch()` from `file://` 
 
 ## Deploy to GitHub Pages
 
-1. Create a GitHub repository and upload the **contents** of `filesure-builder/` to the repository root (not an extra nested `filesure-builder/filesure-builder/` folder).
+1. Create a GitHub repository and upload the contents of the project folder to the repository root.
 2. Confirm `index.html`, `styles.css`, `app.js`, `data-engine.js` and `filings.json` are visible at the repository root.
 3. Open **Settings → Pages**.
 4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then Save.
@@ -76,6 +83,19 @@ Run the pure data-engine tests from the project root with:
 ```bash
 node tests/data-engine.test.js
 ```
+
+The automated test suite checks source-record retention, INR normalization, duplicate handling, revised filing selection, missing-year gaps, anomaly checks and other data-validation rules.
+
+## AI development record
+
+AI assistance was used during project development.
+
+- **Original ChatGPT conversation:** https://chatgpt.com/share/6b34c578-3a28-83ec-b32c-b9f4105411f7
+- **Conversation files:** Available in the `ai-chats/` folder.
+
+## Dataset disclosure
+
+The company and all figures in the supplied dataset are fictional and created for this assignment. They do not represent a real company or actual MCA records.
 
 ## Limitations
 
